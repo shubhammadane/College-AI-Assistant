@@ -1,8 +1,29 @@
-﻿venv/
-.venv/
-__pycache__/
-*.pyc
-.env
+# Virtual environments
 venv/
+.venv/
+env/
+ENV/
+
+# Python cache & artifacts
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+*.log
+
+# Environment variables & secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Vector store cache (optional: keep index/pkl tracked or ignore local builds)
+# vectorstore/index.faiss
+# vectorstore/metadata.pkl
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
